@@ -23,7 +23,7 @@ repository               : "PradeepKumarMallaiah/PradeepKumarMallaiah.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Profile.png"
+  avatar           : "Profile.jpg"
   name             : "Pradeep Kumar Mallaiah"
   pronouns         : "he/him" # example: "he/him"  
   bio              : "Ph.D. Student | Cyber-Physical Systems Security and Resilience of Critical Infrastructure "
