@@ -10,6 +10,18 @@ This research investigates cybersecurity vulnerabilities in Electric Vehicle (EV
 
 The research aims to develop intelligent attack detection mechanisms capable of identifying malicious charging behavior while maintaining protocol compliance.
 
+## System Architecture
+
+<img src="/images/EVECOSYSTEMARCH.png" alt="Architecture of EV Charging Ecosystem with CPM Attack point" width="100%">
+
+*Figure 1.Architecture of EV Charging Ecosystem with CPM Attack point .*
+
+## Experimental Results
+
+<img src="/images/ocpp-detection-results.png" alt="Attack Detection Results" width="100%">
+
+*Figure 2. Performance evaluation of machine learning-based attack detection.*
+
 ## Research Objectives
 
 - Characterize OCPP-based charge-profile manipulation attacks.
