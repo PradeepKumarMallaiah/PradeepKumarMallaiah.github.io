@@ -18,7 +18,7 @@ The research aims to develop intelligent attack detection mechanisms capable of 
 
 ##  Different types of CPMA scenarios
 
-<img src="/images/flow_CPMA.png" alt="Conceptual diagram of different types of CPMA scenarios" width="50%">
+<img src="/images/Flow_CPMA.png" alt="Conceptual diagram of different types of CPMA scenarios" width="50%">
 
 *Figure 2. Conceptual diagram of different types of CPMA scenarios*
 
