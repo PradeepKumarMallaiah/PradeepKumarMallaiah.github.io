@@ -3,7 +3,6 @@ title: "Cybersecurity of Electric Vehicle Charging Infrastructure"
 excerpt: "Machine learning-based detection of OCPP charge-profile manipulation attacks in EV charging ecosystems."
 collection: portfolio
 ---
-
 ## Project Overview
 
 This research investigates cybersecurity vulnerabilities in Electric Vehicle (EV) charging infrastructure, focusing on Charge Profile Manipulation Attacks (CPMAs) within the Open Charge Point Protocol (OCPP) communication framework.
@@ -23,7 +22,7 @@ The research aims to develop intelligent attack detection mechanisms capable of 
 *Figure 2. Conceptual diagram of different types of CPMA scenarios*
 
 ##   Gradual fluctuations in charging rate and demand due to CPMAs
-<img src="/images/average_CPMA_attack.png" alt=" Gradual fluctuations in charging rate and demand due to CPMAs" width="50%">
+<img src="/images/average_CPM_attack.png" alt=" Gradual fluctuations in charging rate and demand due to CPMAs" width="50%">
 
 *Figure 3.Gradual fluctuations in charging rate and demand due to CPMAs.*
 
