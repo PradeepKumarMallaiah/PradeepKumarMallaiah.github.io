@@ -18,44 +18,44 @@ The research aims to develop intelligent attack detection mechanisms capable of 
 
 ##  Different types of CPMA scenarios
 
-<img src="/images/flow_CPMA.png" alt="Conceptual diagram of different types of CPMA scenarios" width="100%">
+<img src="/images/flow_CPMA.png" alt="Conceptual diagram of different types of CPMA scenarios" width="50%">
 
 *Figure 2. Conceptual diagram of different types of CPMA scenarios*
 
 ##   Gradual fluctuations in charging rate and demand due to CPMAs
-<img src="/images/average_CPMA_attack.png" alt=" Gradual fluctuations in charging rate and demand due to CPMAs" width="100%">
+<img src="/images/average_CPMA_attack.png" alt=" Gradual fluctuations in charging rate and demand due to CPMAs" width="50%">
 
 *Figure 3.Gradual fluctuations in charging rate and demand due to CPMAs.*
 
 ##  Block diagram of Proposed ML-based MADS
-<img src="/images/MODFRAME.png" alt="Block diagram of Proposed ML-based MADS width="100%">
+<img src="/images/MODFRAME.png" alt="Block diagram of Proposed ML-based MADS width="50%">
 
 *Figure 4.Block diagram of Proposed ML-based MADS .*
 
 
 ## Experimental Results (Performance evaluation of machine learning-based attack detection)
 
-<img src="/images/gen_confusion_matrix_mlp_updated.png" alt=" Confusion matrices of MLP " width="100%">
+<img src="/images/gen_confusion_matrix_mlp_updated.png" alt=" Confusion matrices of MLP " width="50%">
 
 *Figure 1.Confusion matrices of MLP.*
 
 ## Experimental Results (Precision–Recall–F1
 scores)
 
-<img src="/images/MLP.png" alt="Precision–Recall–F1 scores" width="100%">
+<img src="/images/MLP.png" alt="Precision–Recall–F1 scores" width="50%">
 
 *Figure 2.Confusion matrices of MLP.*
 
 ## Experimental Results (Performance evaluation of machine learning-based attack detection)
 
-<img src="/images/generated_confusion_matrix_rf_updated.png" alt=" Confusion matrices of RF " width="100%">
+<img src="/images/generated_confusion_matrix_rf_updated.png" alt=" Confusion matrices of RF " width="50%">
 
 *Figure 3.Confusion matrices of RF.*
 
 ## Experimental Results (Precision–Recall–F1
 scores)
 
-<img src="/images/RF.png" alt="Precision–Recall–F1 scores" width="100%">
+<img src="/images/RF.png" alt="Precision–Recall–F1 scores" width="50%">
 
 *Figure 4.Confusion matrices of MLP.*
 
