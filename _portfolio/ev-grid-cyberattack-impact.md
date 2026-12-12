@@ -12,7 +12,7 @@ The research establishes a relationship between malicious charging behavior and 
 
 ## CPS System Environment
 
-<img src="/images/CPS_syst_envron.png" alt="CPS System Environment" width="100%">
+<img src="/images/CPS_syst_environ.pngpng" alt="CPS System Environment" width="100%">
 
 *Figure 1. CPS System Environment *
 
