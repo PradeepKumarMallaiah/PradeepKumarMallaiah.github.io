@@ -118,3 +118,16 @@ a{color:var(--c-gold)}
     padding: 1.2rem;
   }
 }
+/* Keep the profile sidebar visible while scrolling */
+
+@media (min-width: 1024px) {
+  #main > .sidebar {
+    position: sticky;
+    top: 85px;
+    align-self: start;
+    height: auto;
+    max-height: calc(100vh - 105px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+}
