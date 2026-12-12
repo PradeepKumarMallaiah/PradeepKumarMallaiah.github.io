@@ -18,16 +18,21 @@ The research establishes a relationship between malicious charging behavior and 
 
 ## Proposed CPS Architecture
 
-<img src="/images/CPS Architecture.png" alt="CPS-Architecture" width="100%">
+<img src="/images/CPS Architecture.png" alt="CPS-Architecture" width="85%">
 
 *Figure 2. Proposed CPS Architecture *
 
 ## Proposed Cyber Attack Impact analaysis Methodology
 
-<img src="/images/Cyber-attack Impact Analysis.png" alt="Cyber-attack Impact Analysis" width="75%">
+<img src="/images/Cyber-attack Impact Analysis.png" alt="Cyber-attack Impact Analysis" width="65%">
 
 *Figure 3. Proposed Cyber-attack Impact Analysis Methodology *
 
+## Attack Vector, Impact & NESCOR Mapping
+
+<img src="/images/Attackvect_Impact_Nescor_mapping.png" alt="Attack Vector, Impact & NESCOR Mapping" width="75%">
+
+*Figure 4. Attack Vector, Impact & NESCOR Mapping *
 ## Experimental Results
 ## Grid Parameters 
 
