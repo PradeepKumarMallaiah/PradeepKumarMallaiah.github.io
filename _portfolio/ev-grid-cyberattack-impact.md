@@ -10,6 +10,42 @@ This research investigates the physical consequences of cyberattacks targeting E
 
 The research establishes a relationship between malicious charging behavior and critical power system operational parameters to characterize cyber-induced grid disturbances.
 
+## CPS System Environment
+
+<img src="/images/CPS_syst_envron.png" alt="CPS System Environment" width="100%">
+
+*Figure 1. CPS System Environment *
+
+## Proposed CPS Architecture
+
+<img src="/images/CPS Architecture.png" alt="CPS Architecture" width="100%">
+
+*Figure 2. Proposed CPS Architecture *
+
+## Proposed Cyber Attack Impact analaysis Methodology
+
+<img src="/images/Cyber-attack Impact Analysis.png" alt="Cyber-attack Impact Analysis" width="75%">
+
+*Figure 3. Proposed Cyber-attack Impact Analysis Methodology *
+
+## Experimental Results
+## Grid Parameters 
+
+<img src="/images/Grid_param.png" alt="Grid Parameters" width="50%">
+
+*Figure 1. Grid Parameters I_bat_ref, initial SOC*
+## Battery Parameters 
+
+<img src="/images/Battery_param.png" alt="Battery Parameters" width="50%">
+
+*Figure 2. Battery Parameters Battery SOC & Battery current*
+
+## Active Power 
+
+<img src="/images/active_pow.png" alt="Active Power" width="50%">
+
+*Figure 3. Active power before and after attack*
+
 ## Research Objectives
 
 - Model cyberattack-induced EV charging load variations.
