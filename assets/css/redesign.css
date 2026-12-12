@@ -59,3 +59,62 @@ a{color:var(--c-gold)}
 .cert-thumb{position:absolute;top:0;bottom:0;left:0;width:25%;border-radius:.2rem;background:var(--c-gold)}
 
 @media (max-width:63.9375em){.page{padding:1.2rem 1.1rem 1.5rem}}
+/* Fix sidebar and main content overlap */
+
+#main:has(> .sidebar) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+#main:has(> .sidebar)::before,
+#main:has(> .sidebar)::after {
+  display: none;
+}
+
+#main > .sidebar {
+  position: relative;
+  inset: auto;
+  float: none;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  box-sizing: border-box;
+  padding: 1.6rem 1.4rem;
+}
+
+#main:has(> .sidebar) > .page,
+#main:has(> .sidebar) > .archive {
+  float: none;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Desktop layout */
+@media (min-width: 925px) {
+  #main:has(> .sidebar) {
+    grid-template-columns:
+      minmax(220px, 260px) minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  #main:has(> .sidebar) > .page__related {
+    grid-column: 2;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 924px) {
+  #main:has(> .sidebar) {
+    gap: 16px;
+  }
+
+  #main > .sidebar {
+    padding: 1.2rem;
+  }
+}
