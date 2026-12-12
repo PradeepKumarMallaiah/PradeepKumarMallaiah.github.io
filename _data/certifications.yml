@@ -1,0 +1,9 @@
+# Certifications carousel on the About page.
+# The section stays hidden until you add at least one entry.
+# To add one, copy the block below, remove the leading "# " on each line, and fill it in.
+#
+# - title: "Certificate title"
+#   date: "Oct 2025"
+#   issuer: "Issuer name"
+#   url: "https://link-to-verify-the-certificate"
+#   image: "/images/certs/my-certificate.png"   # optional; upload the image to images/certs/
