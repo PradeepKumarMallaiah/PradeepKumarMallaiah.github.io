@@ -36,7 +36,6 @@ function toggleTheme() {
   setTheme(new_theme);
   redrawPlotly();
 }
-}
 
 // Defer the loading of Mermaid to only if there is a field on the page to be rendered
 let mermaidElements = document.querySelectorAll("pre>code.language-mermaid");
