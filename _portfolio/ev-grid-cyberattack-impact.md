@@ -18,7 +18,7 @@ The research establishes a relationship between malicious charging behavior and 
 
 ## Proposed CPS Architecture
 
-<img src="/images/CPS Architecture.png" alt="CPS Architecture" width="100%">
+<img src="/images/CPS Architecture.png" alt="CPS-Architecture" width="100%">
 
 *Figure 2. Proposed CPS Architecture *
 
