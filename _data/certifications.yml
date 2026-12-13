@@ -7,3 +7,17 @@
 #   issuer: "Issuer name"
 #   url: "https://link-to-verify-the-certificate"
 #   image: "/images/certs/my-certificate.png"   # optional; upload the image to images/certs/
+- title: "BEST ACADEMIC RESEARCHER GLOBAL AWARD"
+  date: "December 2018"
+  issuer: "Association of Scientists, Developers and Faculties"
+  image: "/images/certs/Academic research 2018_1.pdf"
+
+- title: "Your Second Certificate Title"
+  date: "October 2026"
+  issuer: "Issuing Organization"
+  image: "/images/certs/certificate-2.png"
+
+- title: "Your Third Certificate Title"
+  date: "September 2026"
+  issuer: "Issuing Organization"
+  image: "/images/certs/certificate-3.png"
