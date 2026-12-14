@@ -44,7 +44,7 @@ I am passionate about translating research into practical and deployable securit
 
 <div class="certs" id="certs" tabindex="0" role="region" aria-label="Certifications, scrollable">
 {%- for c in site.data.certifications %}
-<article class="cert">{% if c.image %}<img src="{{ base_path }}{{ c.image }}" alt="{{ c.title }}" loading="lazy">{% else %}<div class="cert__ph"><i class="fas fa-award" aria-hidden="true"></i></div>{% endif %}<h3>{{ c.title }}</h3><time>{{ c.date }}</time><small>Issued by: {{ c.issuer }}</small>{% if c.url %}<a href="{{ c.url }}">View certificate</a>{% endif %}</article>
+<article class="cert">{% if c.image %}<img src="{{ c.image | relative_url }}" alt="{{ c.title }}" loading="lazy">{% else %}<div class="cert__ph"><i class="fas fa-award" aria-hidden="true"></i></div>{% endif %}<h3>{{ c.title }}</h3><time>{{ c.date }}</time><small>Issued by: {{ c.issuer }}</small>{% if c.url %}<a href="{{ c.url }}">View certificate</a>{% endif %}</article>
 {%- endfor %}
 </div>
 <div class="cert-track" aria-hidden="true"><div class="cert-thumb" id="cert-thumb"></div></div>
