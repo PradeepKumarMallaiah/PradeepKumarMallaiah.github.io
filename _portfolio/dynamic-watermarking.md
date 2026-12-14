@@ -24,7 +24,7 @@ The proposed approach incorporates a known watermarking signal to facilitate the
 
 ## Design of Grid-Specific Dynamic Watermark signal 
 
-<img src="{{ '/images/Grid_Dyna/circuit.png' | relative_url }}" alt="Equivalent DCMG connected to the power system network" width="100%">
+<img src="{{ '/images/Grid_Dyna/Design.png' | relative_url }}" alt="Equivalent DCMG connected to the power system network" width="100%">
 
 *Figure 3.Design procedure of GSDW signal and its plot in MATLAB plot*
 
@@ -42,25 +42,25 @@ The proposed approach incorporates a known watermarking signal to facilitate the
 
 ## Experimental Results
 
-<img src="{{ ''/images/Grid_Dyna/FinalNormal.png' | relative_url }}" alt="Balanced load distribution in MG1 and MG2 during normal operation" width="100%">
+<img src="{{ '/images/Grid_Dyna/FinalNormal.png' | relative_url }}" alt="Balanced load distribution in MG1 and MG2 during normal operation" width="100%">
 
 *Figure 6. Balanced load distribution in MG1 and MG2 during normal operation without attack and GSDW Signal, with load change point att=4 seconds.*
 
 ## Existing system’s inability to detect Replay attack dynamics 
 
-<img src="{{ ''/images/Grid_Dyna/FinalAttack.png' | relative_url }}" alt="Existing system’s inability to detect Replay attack dynamics " width="100%">
+<img src="{{ '/images/Grid_Dyna/FinalAttack.png' | relative_url }}" alt="Existing system’s inability to detect Replay attack dynamics " width="100%">
 
 *Figure 7. Existing system’s inability to detect Replay attack dynamics at t = 3 seconds, followed by undesired behavior after load change in the absence of GSDW.*
 
 ## Real-time detection of Replay Attack
 
-<img src="{{ ''/images/Grid_Dyna/FinalGSDW.png' | relative_url }}" alt="Real-time detection of Replay Attack" width="100%">
+<img src="{{ '/images/Grid_Dyna/FinalGSDW.png' | relative_url }}" alt="Real-time detection of Replay Attack" width="100%">
 
 *Figure 8. Real-time detection of Replay Attack inducing Non-zero residual (discrepancy) at t=3 seconds using proposed GSDW signal.*
 
 ## Observer System behavior for DCMG-1 and DCMG-2 across Various Scenarios
 
-<img src="{{ ''/images/Grid_Dyna/Result.png' | relative_url }}" alt="Observer System behavior for DCMG-1 and DCMG-2 across Various Scenarios" width="100%">
+<img src="{{ '/images/Grid_Dyna/Result.png' | relative_url }}" alt="Observer System behavior for DCMG-1 and DCMG-2 across Various Scenarios" width="100%">
 
  *Figure 9.Observer System behavior for DCMG-1 and DCMG-2 across Various Scenarios*
 
