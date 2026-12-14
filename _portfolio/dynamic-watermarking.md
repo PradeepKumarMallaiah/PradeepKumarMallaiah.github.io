@@ -65,7 +65,7 @@ The proposed approach incorporates a known watermarking signal to facilitate the
  *Figure 9.Observer System behavior for DCMG-1 and DCMG-2 across Various Scenarios*
 
  ##  Voltage and current status in various scenarios at Consensus Controller
-<img src="{{ ''/images/Grid_Dyna/CCC.png' | relative_url }}" alt=" Voltage and current status in various scenarios at Consensus Controller" width="100%">
+<img src="{{ '/images/Grid_Dyna/CCC.png' | relative_url }}" alt=" Voltage and current status in various scenarios at Consensus Controller" width="100%">
  *Figure 9. Voltage and current status in various scenarios at Consensus Controller*
 
 ## Research Objectives
