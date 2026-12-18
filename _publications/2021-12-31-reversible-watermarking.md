@@ -1,7 +1,7 @@
 ---
 title: "Reversible Watermarking Using Hyperchaotic System for Secure Image Transmission"
 collection: publications
-category: journal
+category: manuscripts
 permalink: /publication/reversible-watermarking-2021
 excerpt: "A reversible digital watermarking framework integrating hyperchaotic encryption and DNA sequences for secure medical image transmission and lossless image recovery."
 date: 2021-12-31
