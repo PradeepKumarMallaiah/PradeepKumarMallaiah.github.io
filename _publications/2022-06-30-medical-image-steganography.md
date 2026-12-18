@@ -1,7 +1,7 @@
 ---
 title: "Hybrid Compression and DNA Sequence of Hyper Chaos System for Medical Image Steganography"
 collection: publications
-category: journal
+category: manuscripts
 permalink: /publication/medical-image-steganography-2022
 excerpt: "A hybrid compression and hyperchaotic DNA-based steganography framework for secure medical image transmission while preserving image quality."
 date: 2022-06-30
