@@ -190,3 +190,33 @@ a{color:var(--c-gold)}
 html[data-theme="dark"] .sidebar .fa-linkedin {
     color: #70b5f9;
 }
+/* Display all sidebar profile links with visible URLs */
+
+.sidebar .author__urls a[href] {
+    display: grid;
+    grid-template-columns: 1.2rem minmax(0, 1fr);
+    column-gap: 8px;
+    row-gap: 4px;
+    align-items: center;
+    padding: 6px 4px;
+}
+
+/* Display the actual hyperlink underneath its label */
+
+.sidebar .author__urls a[href]::after {
+    content: attr(href);
+    grid-column: 2;
+    font-size: 0.65rem;
+    color: var(--c-gold);
+    text-decoration: underline;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+}
+
+/* Highlight hyperlinks on hover */
+
+.sidebar .author__urls a[href]:hover {
+    background-color: var(--c-card2);
+    border-radius: 6px;
+}
