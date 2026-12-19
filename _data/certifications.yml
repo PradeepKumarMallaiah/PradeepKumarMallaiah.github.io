@@ -1,0 +1,73 @@
+# Certifications carousel on the About page.
+# The section stays hidden until you add at least one entry.
+# To add one, copy the block below, remove the leading "# " on each line, and fill it in.
+#
+# - title: "Certificate title"
+#   date: "Oct 2025"
+#   issuer: "Issuer name"
+#   url: "https://link-to-verify-the-certificate"
+#   image: "/images/certs/my-certificate.png"   # optional; upload the image to images/certs/
+# Certifications carousel on the About page.
+
+- title: "BEST ACADEMIC RESEARCHER GLOBAL AWARD"
+  date: "December 2018"
+  issuer: "Association of Scientists, Developers and Faculties"
+  image: "/images/certs/certificate-1.jpg"
+
+- title: "YOUNG SCIENTIST AWARD"
+  date: "September 2019"
+  issuer: "Kasetsart University, Chatuchak, Bangkok, Thailand"
+  image: "/images/certs/certificate-2.jpg"
+
+- title: "PROMISING RESEARCHER AWARD"
+  date: "August 2017"
+  issuer: "International Institute of Organised Institute, India/Australia"
+  image: "/images/certs/certificate-3.jpg"
+
+- title: "YOUNG SCIENTIST AWARD"
+  date: "September 2019"
+  issuer: "International Association of Research and Development, Ghaziabad"
+  image: "/images/certs/certificate-4.jpg"
+
+- title: "PROMISING EDUCATOR AWARD"
+  date: "August 2017"
+  issuer: "International Institute of Organised Institute, India/Australia"
+  image: "/images/certs/certificate-5.jpg"
+
+- title: "YOUNG ACHIEVER AWARD"
+  date: "July 2017"
+  issuer: "Rotary District 3190, Bangalore, India"
+  image: "/images/certs/certificate-6.jpg"
+
+- title: "AWARD OF EXCELLENCE"
+  date: "March 2016"
+  issuer: "Make in India, Project Council, an ECI Initiative"
+  image: "/images/certs/certificate-7.jpg"
+
+- title: "BEST GUIDE AWARD"
+  date: "March 2016"
+  issuer: "Make in India, Project Council, an ECI Initiative, India"
+  image: "/images/certs/certificate-8.jpg"
+
+- title: "BEST PROJECT OF THE YEAR"
+  date: "March 2020"
+  issuer: "Karnataka State Council for Science and Technology"
+  image: "/images/certs/certificate-9.jpg"
+
+- title: "1st PLACE IN 6th INTERNATIONAL LEVEL SCIENCE TALENT EXAMINATION"
+  date: "February 2004"
+  issuer: "Government of India"
+  image: "/images/certs/certificate-10.jpg"
+
+- title: "DISTRICT LEVEL AWARD"
+  date: "October 2004"
+  issuer: "Scientific and Social Foundation, Government of India"
+  image: "/images/certs/certificate-11.jpg"
+
+- title: "RECOGNITION BY PRASAR BHARATI"
+  date: "November 2018"
+  issuer: "All India Radio, Government of India"
+  image: "/images/certs/certificate-12.jpg"
+
+
+  
