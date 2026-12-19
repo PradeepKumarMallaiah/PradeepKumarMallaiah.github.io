@@ -148,3 +148,18 @@ a{color:var(--c-gold)}
         padding: 1.2rem 1.1rem 1.5rem;
     }
 }
+/* Full-height sticky sidebar on laptops and desktops */
+
+@media (min-width: 1024px) {
+    #main > .sidebar {
+        position: sticky;
+        top: 85px;
+        height: calc(100vh - 105px);
+        max-height: calc(100vh - 105px);
+        height: calc(100dvh - 105px);
+        max-height: calc(100dvh - 105px);
+        overflow-y: auto;
+        box-sizing: border-box;
+        align-self: start;
+    }
+}
