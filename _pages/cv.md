@@ -21,7 +21,7 @@ I am a Ph.D. student in Computer Engineering at Iowa State University, specializ
   - 2011–2013 | CGPA: 3.80/4.00
 - **B.E. in Electronics and Communication Engineering** — Visvesvaraya Technological University (VTU), Karnataka, India
   - 2007–2011 | CGPA: 3.60/4.00
-  - 
+    
 ## Technical Skills
 
 - **Programming and Scientific Computing:** Python, C, C++, MATLAB, LaTeX
