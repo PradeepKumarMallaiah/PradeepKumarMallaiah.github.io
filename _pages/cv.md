@@ -21,16 +21,14 @@ I am a Ph.D. student in Computer Engineering at Iowa State University, specializ
   - 2011–2013 | CGPA: 3.80/4.00
 - **B.E. in Electronics and Communication Engineering** — Visvesvaraya Technological University (VTU), Karnataka, India
   - 2007–2011 | CGPA: 3.60/4.00
+  - 
+## Technical Skills
 
-## Research Interests
-
-- Cyber-physical systems security and resilience
-- Cybersecurity of critical infrastructure
-- Electric vehicle charging and smart grid security
-- Intelligent transportation systems and GNSS timing security
-- Machine learning-based anomaly detection
-- Dynamic watermarking and signal integrity
-- Embedded systems, VLSI design, and digital signal processing
+- **Programming and Scientific Computing:** Python, C, C++, MATLAB, LaTeX
+- **Machine Learning and Data Analytics:** Scikit-learn, TensorFlow, Pandas, Matplotlib
+- **Power Systems and Real-Time Simulation:** OPAL-RT (RT-LAB), MATLAB/Simulink
+- **VLSI and Hardware Design:** Xilinx, VHDL, Verilog, Cadence
+- **Development Environments and Platforms:** PyCharm, Linux, Windows
 
 ## Research and Professional Experience
 
@@ -116,13 +114,6 @@ Designed a VLSI architecture for visible and invisible digital watermark inserti
 | AGROBOT — VTU Research Grant | Co-Principal Investigator |
 | Assistive Shoe for Blind People — KITS Grant | Principal Investigator |
 
-## Technical Skills
-
-- **Programming and Scientific Computing:** Python, C, C++, MATLAB, LaTeX
-- **Machine Learning and Data Analytics:** Scikit-learn, TensorFlow, Pandas, Matplotlib
-- **Power Systems and Real-Time Simulation:** OPAL-RT (RT-LAB), MATLAB/Simulink
-- **VLSI and Hardware Design:** Xilinx, VHDL, Verilog, Cadence
-- **Development Environments and Platforms:** PyCharm, Linux, Windows
 
 ## Honors and Awards
 
