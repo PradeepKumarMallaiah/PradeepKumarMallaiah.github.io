@@ -163,3 +163,30 @@ a{color:var(--c-gold)}
         align-self: start;
     }
 }
+/* Professional sidebar profile links */
+
+.sidebar .author__urls a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 9px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar .author__urls a:hover {
+    background-color: var(--c-card2);
+}
+
+.sidebar .fa-linkedin {
+    color: #0a66c2;
+}
+
+.sidebar .fa-github {
+    color: var(--c-ink);
+}
+
+html[data-theme="dark"] .sidebar .fa-linkedin {
+    color: #70b5f9;
+}
