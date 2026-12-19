@@ -16,8 +16,7 @@ I am a Ph.D. student in Computer Engineering at Iowa State University, specializ
 ## Education
 
 - **Ph.D. in Computer Engineering** — Iowa State University, Ames, Iowa, USA
-  - Doctoral studies: 2022–Present
-  - CGPA: 3.71/4.00
+  - 2022–Present | CGPA: 3.71/4.00
 - **M.Tech. in VLSI Design and Embedded Systems** — Visvesvaraya Technological University (VTU), Karnataka, India
   - 2011–2013 | CGPA: 3.80/4.00
 - **B.E. in Electronics and Communication Engineering** — Visvesvaraya Technological University (VTU), Karnataka, India
@@ -146,4 +145,5 @@ Designed a VLSI architecture for visible and invisible digital watermark inserti
 - IEEE Power & Energy Society (PES)
 - IEEE Eta Kappa Nu (IEEE-HKN)
 - Confederation of Indian Industry (CII)
+
 [📄 Download Full CV (PDF)]({{ '/files/Pradeep-Kumar-Mallaiah-CV.pdf' | relative_url }})
